@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="css/الرئيسي.css">
+  <script src="js/respond.min.js"></script>
+  <script src="js/html5shiv.min.js"></script>
+</head>
+
+<body>
+
+
+
+  <nav class="navbar navbar-expand-lg fixed-top " data-bs-theme="dark">
+
+    
+    <div class="container ">
+      <h1 class="navbar-brand " id="logo"> وكالة مسافر</h1>
+  <div class="dropdown my-4" >
+    <button class="btn btn-primary dropdown-toggle d-lg-none d-sm-block" type="button" data-bs-toggle="dropdown" aria-expanded="false" id="currentLang">
+      AR 🇾🇪 🌐
+    </button>
+    <ul class="dropdown-menu text-center">
+   
+<li><a class="dropdown-item" href="#" onclick="setLanguage('ar')">🇾🇪 العربية</a></li>
+<li><a class="dropdown-item" href="#" onclick="setLanguage('en')">🇺🇸 English</a></li>
+    </ul>
+  </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#open"
+        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="open">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item mx-2">
+            <a class="nav-link active" aria-current="page" href="الرئيسية.html" id="mane">الرئيسية</a>
+          </li>
+          <li class="nav-item mx-2">
+            <a class="nav-link active" aria-current="page" href="رحلاتي.html" id="trav"> الرحلات</a>
+          </li>
+          <li class="nav-item mx-2">
+            <a class="nav-link active" aria-current="page" href="الاسالة الشائعة.html" id="quss"> الأسئلة الشائعة</a>
+          </li>
+          <li class="nav-item mx-2">
+            <a class="nav-link active" aria-current="page" href="من نحن.html" id="howw"> من نحن</a>
+          </li>
+
+          <li class="nav-item mx-2">
+            <a class="nav-link active" aria-current="page" href="تواصل معنا.html" id="connectt">تواصل بنا</a>
+          </li>
+
+          <li class="nav-item mx-2">
+            <a class="nav-link active" aria-current="page" href="index.html" id="out">خروج</a>
+          </li>
+
+
+
+        </ul>
+
+
+
+          <div class="dropdown my-4  " >
+    <button class="btn btn-primary dropdown-toggle d-lg-block d-none " type="button" data-bs-toggle="dropdown" aria-expanded="false" id="langDesktop">
+      AR 🇾🇪 🌐
+    </button>
+    <ul class="dropdown-menu text-center">
+ 
+<li><a class="dropdown-item" href="#" onclick="setLanguage('ar')">🇾🇪 العربية</a></li>
+<li><a class="dropdown-item" href="#" onclick="setLanguage('en')">🇺🇸 English</a></li>
+    </ul>
+  </div>
+        <form class="d-flex" role="search">
+          <button class="btn btn-outline-success" type="submit"> <a href="احجز الان.html" id="boknoww">احجز الان</a>
+          </button>
+
+        </form>
+      </div>
+
+   
+
+    
+  </nav>
+
+
+  <div class="te">
+    <h3 id="title"> وكالة مسافر لسفريات و السياحة ترحب بكم</h1>
+  </div>
+
+
+  <section class="mt-5">
+
+    <div class="container mt-3 ">
+      <div id="desc" class="main-title"> اكتشف العالم معنا</div>
+      <!-- سلايدر -->
+      <div id="mainSlider" class="carousel slide mb-5" data-bs-ride="carousel">
+        <div class="carousel-inner ">
+          <div class="carousel-item active">
+            <img src="img/منضر7.jpg" alt="وجهة ١">
+            <div class="carousel-caption  d-block">
+              <h5 id="ra">رحلات بحرية ساحرة</h5>
+              <p id="raa"> استمتع بأجمل الرحلات حول البحر والمناظر الخلابة </p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/منضر3.jpg" alt="وجهة ٢">
+            <div class="carousel-caption  d-block">
+              <h5 id="rb"> صيف أوروبي لا يُنسى </h5>
+              <p id="rab"> اكتشف حضارات أوروبا، ثقافة وفن وجمال لا ينتهي </p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/منضر4.jpg" alt="وجهة ٣">
+            <div class="carousel-caption d-block">
+              <h5 id="rc"> تجارب المغامرات في أوروبي </h5>
+              <p id="rac"> رحلات الطبيعة والمغامرات وسط الغابات والجبال المدهشة </p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/منضر6.jpg" alt="وجهة ٤">
+            <div class="carousel-caption  d-block">
+              <h5 id="rd"> إقامة فاخرة ومعالم تاريخية </h5>
+              <p id="rad"> فنادق فخمة وزيارات لأقدم المدن والمعالم العالمية </p>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#mainSlider" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#mainSlider" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+      <!-- الرحلات الاكثر شعبية -->
+      <div class="section-title text-center">
+        <p id="re"> الرحلات الأكثر شعبية </p>
+      </div>
+      <div class="row row-cols-1 row-cols-md-4 g-4 popular-trips">
+        <div class="col-lg-3 col-md-6 col-sm-12 col-12 ">
+          <div class="card h-100 text-center">
+            <img src="img/كندا2.jpg" class="card-img-top" alt="">
+            <div class="card-body">
+              <h6 id="canada" class="card-title">كندا</h6>
+              <p id="canadades" class="card-text"> تتميز بالسياحه الطبيعيه مثل شلالات نياجارا والحدائق الوطنية والمناظر
+                الخلابه </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-12 col-12 ">
+          <div class="card h-100 text-center">
+            <img src="img/المانيا1.jpg" class="card-img-top" alt="">
+            <div class="card-body">
+              <h6 id="germany" class="card-title">المانيا</h6>
+              <p id="germanydes" class="card-text"> تجذب السياح بمدنها العريقة وقلاعها الجميلة مثل قلعة نويشفانشتاين
+                ومهرجاناتها</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-12 col-12 ">
+          <div class="card h-100 text-center">
+            <img src="img/النمسا2.jpg" class="card-img-top" alt="">
+            <div class="card-body">
+              <h6 id="alnamsa" class="card-title">النمسا</h6>
+              <p id="alnamsades" class="card-text"> تشتهر بالسياحه الجبيله في جبال الالب ومدنها التاريخيه مثل فيينا
+                وسالزبورغ</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-12 col-12 ">
+          <div class="card h-100 text-center">
+            <img src="img/تركيا.jpg" class="card-img-top" alt="اسطنبول">
+            <div class="card-body">
+              <h6 id="tork" class="card-title">اسطنبول</h6>
+              <p id="torkdes" class="card-text"> عبق التاريخ وجمال المضيق وأسواق البازارات والقصور العثمانية</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+
+      <!-- خدماتنا -->
+      <div class="section-title text-center">
+        <p id="serves">خدماتنا</p>
+      </div>
+      <div class="row row-cols-1 row-cols-md-3 g-4 mb-5 services">
+        <div class="col col-md-12">
+          <div class="card text-center h-100 py-4">
+            <div class="service-icon"><i class="bi bi-airplane-engines"></i></div>
+            <h5 class="card-title" id="servespl"> خدمة الطيران</h5>
+            <p class="card-text" id="servespldes"> جميع حجوزات الطيران لأفضل الخطوط وبأسعار منافسة إلى جميع أنحاء العالم
+            </p>
+          </div>
+        </div>
+        <div class="col col-md-6">
+          <div class="card text-center h-100 py-4">
+            <div class="service-icon"><i class="bi bi-building"></i></div>
+            <h5 class="card-title" id="servesho"> خدمة الفنادق</h5>
+            <p class="card-text" id="serveshodes"> حجوزات أرقى الفنادق والفيلات والشقق، مع خيارات تلائم الجميع</p>
+          </div>
+        </div>
+        <div class="col col-md-6">
+          <div class="card text-center h-100 py-4">
+            <div class="service-icon"><i class="bi bi-cup-straw"></i></div>
+            <h5 id="servesre" class="card-title"> خدمة المطاعم</h5>
+            <p class="card-text" id="servesrsdes"> توصيات بأفضل المطاعم وتجارب تذوق الطعام حول العالم</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+
+    <div class="container mt-4">
+      <div class="row">
+
+        <div class="nm2 col-12  col-md-12 col-lg-4 mb-4 order-1">
+          <div class="contact p-3">
+            <div class="d-flex align-items-center flex-nowarp">
+              <div class=" cont-text">
+                <h3 id="logoo"> وكالة مسافر</h3>
+                <p id="logotext"> من أعرق و أقدم المكاتب المعتمدة في الجمهورية اليمنية,حيث نعتمد بخبرتنا لاكثر من 20
+                  عاما في مجال تنظيم الرحلات وتقديم الخدمات المتكاملة للمسافرين داخل اليمن وخارجها</p>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+
+
+
+
+        <div class="nm1 col-12 col-md-6 col-lg-4 mb-4 order-3">
+          <div class="contact p-3">
+            <div class="d-flex align-items-center flex-nowarp">
+              <div class=" cont-text">
+                <h3 id="connect" >تواصل معنا</h3>
+
+
+
+
+
+
+
+
+                <div class="container mt-4">
+                  <div class="row">
+
+                    <div class="col-lg-12 ">
+                      <div class="cont1 ">
+                        <div class="d-flex align-items-center flex-nowarp">
+                          <div class=" im" style="width: 30%;">
+                            <img src="img/e.png" class="img-fluid" alt="صورة">
+                          </div>
+                          <div class=" cont1-text" style="width: 70%;">
+                            <p>mosafer@gmail.com <br> saad@gmail.com</p>
+                          </div>
+
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-lg-12 ">
+                      <div class="cont1">
+                        <div class="d-flex align-items-center flex-nowarp">
+                          <div class=" im" style="width: 30%;">
+                            <img src="img/h.png" class="img-fluid" alt="صورة">
+                          </div>
+                          <div class=" cont1-text" style="width: 70%;">
+  <p class="phone2" id="mynum">967 158 772  967+    </p>
+         <p class="phone2" id="mynum1">339 035 780  967+    </p>                          </div>
+
+                        </div>
+                      </div>
+                    </div>
+
+
+                    <div class="col-lg-12 ">
+                      <div class="cont1 ">
+                        <div class="d-flex align-items-center flex-nowarp">
+                          <div class=" im" style="width: 30%;">
+                            <img src="img/l.png" class="img-fluid" alt="صورة">
+                          </div>
+                          <div class=" cont1-text" style="width: 70%;">
+
+                            <p id="loc"> اليمن - صنعاءالامانه - شارع الزبيري - امام سبافون</p>
+                          </div>
+
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+
+
+
+
+
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+
+
+        <div class="nm3 col-12 col-md-6 col-lg-4 mb-4 order-2">
+          <div class="contact p-3">
+            <div class="d-flex align-items-center flex-nowarp">
+              <div class=" cont-text">
+                <h3 id="fast"> روابط سريعة</h3>
+                <a class="as" href="الرئيسية.html" id="manen">الرئيسية</a>
+                <a href="رحلاتي.html" id="travv">الرحلات</a>
+                <a href="تواصل معنا.html" id="connecttt"> تواصل معنا</a>
+                <a href="الاسالة الشائعة.html" id="qus"> الاسالة الشائعة</a>
+                <a href="من نحن.html" id="how"> من نحن</a>
+
+                <a href="احجز الان.html" id="boknow"> احجز رحلتك الان</a>
+
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+
+
+      </div>
+    </div>
+    <div class="end ">
+      <p id="end"> © 2026 وكالة مسافر. جميع الحقوق محفوظة </p>
+
+      <a href="#"><i class="fa-brands fa-facebook"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+
+  </footer>
+  <script src="js/jquery-4.0.0.min.js"></script>
+  <script src="js/saad.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

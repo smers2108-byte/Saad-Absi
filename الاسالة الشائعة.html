@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="css/الرئيسي.css">
+  <script src="js/respond.min.js"></script>
+  <script src="js/html5shiv.min.js"></script>
+</head>
+
+<body>
+
+
+
+
+  <nav class="navbar navbar-expand-lg fixed-top " data-bs-theme="dark">
+
+    
+    <div class="container ">
+      <h1 class="navbar-brand " id="logo"> وكالة مسافر</h1>
+  <div class="dropdown my-4" >
+    <button class="btn btn-primary dropdown-toggle d-lg-none d-sm-block" type="button" data-bs-toggle="dropdown" aria-expanded="false" id="currentLang">
+      AR 🇾🇪 🌐
+    </button>
+    <ul class="dropdown-menu text-center">
+   
+<li><a class="dropdown-item" href="#" onclick="setLanguage('ar')">🇾🇪 العربية</a></li>
+<li><a class="dropdown-item" href="#" onclick="setLanguage('en')">🇺🇸 English</a></li>
+    </ul>
+  </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#open"
+        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="open">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item mx-2">
+            <a class="nav-link active" aria-current="page" href="الرئيسية.html" id="mane">الرئيسية</a>
+          </li>
+          <li class="nav-item mx-2">
+            <a class="nav-link active" aria-current="page" href="رحلاتي.html" id="trav"> الرحلات</a>
+          </li>
+          <li class="nav-item mx-2">
+            <a class="nav-link active" aria-current="page" href="الاسالة الشائعة.html" id="quss"> الأسئلة الشائعة</a>
+          </li>
+          <li class="nav-item mx-2">
+            <a class="nav-link active" aria-current="page" href="من نحن.html" id="howw"> من نحن</a>
+          </li>
+
+          <li class="nav-item mx-2">
+            <a class="nav-link active" aria-current="page" href="تواصل معنا.html" id="connectt">تواصل بنا</a>
+          </li>
+
+          <li class="nav-item mx-2">
+            <a class="nav-link active" aria-current="page" href="index.html" id="out">خروج</a>
+          </li>
+
+
+
+        </ul>
+
+
+
+          <div class="dropdown my-4  " >
+    <button class="btn btn-primary dropdown-toggle d-lg-block d-none " type="button" data-bs-toggle="dropdown" aria-expanded="false" id="langDesktop">
+      AR 🇾🇪 🌐
+    </button>
+    <ul class="dropdown-menu text-center">
+ 
+<li><a class="dropdown-item" href="#" onclick="setLanguage('ar')">🇾🇪 العربية</a></li>
+<li><a class="dropdown-item" href="#" onclick="setLanguage('en')">🇺🇸 English</a></li>
+    </ul>
+  </div>
+        <form class="d-flex" role="search">
+          <button class="btn btn-outline-success" type="submit"> <a href="احجز الان.html" id="boknoww">احجز الان</a>
+          </button>
+
+        </form>
+      </div>
+
+   
+
+    
+  </nav>
+
+
+
+
+
+  
+<section >
+  <div class="faq-header text-center">
+    <div class="faq-title" id="qusc"> الأسئلة الشائعة</div>
+    <div class="faq-sub" id="coust"> هنا تجد أهم الإجابات على استفسارات عملائنا عن خدمات ومسارات وكالة مسافر</div>
+  </div>
+
+
+  <section class="container mb-4" style="max-width:750px;">
+    <div class="accordion" id="faqAccordion">
+
+      <div class="accordion-item ">
+        <h2 class="accordion-header" id="heading1">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1" aria-expanded="true" aria-controls="q1">
+<div id="g" > كيف يمكنني ان اقوم بحجز رحلة ؟</div>            </button>
+        </h2>
+        <div id="q1" class="accordion-collapse collapse " aria-labelledby="heading1" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+           <p id="ge"> يمكنك الحجز بسهولة من خلال موقعنا الإلكتروني عبر صفحة "<b>احجز رحلتك الآن</b>"، أو التواصل مع فريقنا عبر الهاتف أو الواتساب، كما يمكن زيارة مقر الوكالة مباشرة.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading2">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2" aria-expanded="false" aria-controls="q2">
+<div id="get"> هل تقدمون خدمة تأجير السيارات من والى المطار ؟ </div>           </button>
+        </h2>
+        <div id="q2" class="accordion-collapse collapse" aria-labelledby="heading2" data-bs-parent="#faqAccordion">
+          <div class="accordion-body" id="gett">
+نعم,نقدم خدمات تاجير السيارات من والى المطار يمكننا ان نرتبها لك           </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading3">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3" aria-expanded="false" aria-controls="q3">
+         <div id="getg">  ما طرق الدفع المتاحة؟</div> 
+          </button>
+        </h2>
+        <div id="q3" class="accordion-collapse collapse" aria-labelledby="heading3" data-bs-parent="#faqAccordion">
+          <div class="accordion-body" id="getge">
+            نوفر الدفع النقدي، التحويل البنكي، الدفع الإلكتروني وبطاقات الائتمان، وبعض الرحلات تدعم الدفع عند الوصول (تبعاً للشروط والأحكام).
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading4">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q4" aria-expanded="false" aria-controls="q4">
+          <div id="getget"> هل يمكن إلغاء أو تعديل الحجز بعد الدفع؟</div> 
+          </button>
+        </h2>
+        <div id="q4" class="accordion-collapse collapse" aria-labelledby="heading4" data-bs-parent="#faqAccordion">
+          <div class="accordion-body" id="getgett">
+            نعم، يمكن ذلك حسب سياسة كل رحلة أو مزود خدمة. فريقنا يساعدك في عمليات الإلغاء أو التعديل ويوضح لك تفاصيل الرسوم أو الفروقات.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading5">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q5" aria-expanded="false" aria-controls="q5">
+           <div id="getgette"> هل يمكن ترتيب رحلات خاصة أو برامج سياحية حسب الطلب؟</div>
+          </button>
+        </h2>
+        <div id="q5" class="accordion-collapse collapse" aria-labelledby="heading5" data-bs-parent="#faqAccordion">
+          <div class="accordion-body" id="combeny">
+            بالتأكيد! نُخصص لك رحلات وبرامج متكاملة بناء على رغباتك، سواء كانت فردية، عائلية أو لمجموعات/شركات.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading6">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q6" aria-expanded="false" aria-controls="q6">
+           <div id="bay"> كيف أتأكد من أمان الحجوزات والدفع؟</div>
+          </button>
+        </h2>
+        <div id="q6" class="accordion-collapse collapse" aria-labelledby="heading6" data-bs-parent="#faqAccordion">
+          <div class="accordion-body" id="bayy">
+            وكالة مسافر مرخصة رسمياً ومعتمدة من الجهات المختصة. كل المدفوعات خلال قنوات آمنة مع إيصالات وعقود رسمية.
+          </div>
+        </div>
+      </div>
+    
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+ 
+  <div class="contact-cta-section ">
+    <h2 id="contc"> تواصل معنا مباشرة</h2>
+    <p id="areyou"> هل أنت جاهز للحجز أم ما زال لديك استفسار؟</p>
+   
+    <div class="cta-btns d-flex">
+    <div>  <a href="احجز الان.html" class="btn btn-warning " id="boknowww">احجز الآن</a></div>
+    <div>  <a href="تواصل معنا.html" class="btn btn-outline-light " id="connectttt">تواصل معنا</a></div>
+    </div>
+  </div>
+  </div>
+</div>
+
+</section>
+
+
+
+  
+  
+  <footer>
+
+    <div class="container mt-4">
+      <div class="row">
+
+        <div class="nm2 col-12  col-md-12 col-lg-4 mb-4 order-1">
+          <div class="contact p-3">
+            <div class="d-flex align-items-center flex-nowarp">
+              <div class=" cont-text">
+                <h3 id="logoo"> وكالة مسافر</h3>
+                <p id="logotext"> من أعرق و أقدم المكاتب المعتمدة في الجمهورية اليمنية,حيث نعتمد بخبرتنا لاكثر من 20
+                  عاما في مجال تنظيم الرحلات وتقديم الخدمات المتكاملة للمسافرين داخل اليمن وخارجها</p>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+
+
+
+
+        <div class="nm1 col-12 col-md-6 col-lg-4 mb-4 order-3">
+          <div class="contact p-3">
+            <div class="d-flex align-items-center flex-nowarp">
+              <div class=" cont-text">
+                <h3 id="connect" >تواصل معنا</h3>
+
+
+
+
+
+
+
+
+                <div class="container mt-4">
+                  <div class="row">
+
+                    <div class="col-lg-12 ">
+                      <div class="cont1 ">
+                        <div class="d-flex align-items-center flex-nowarp">
+                          <div class=" im" style="width: 30%;">
+                            <img src="img/e.png" class="img-fluid" alt="صورة">
+                          </div>
+                          <div class=" cont1-text" style="width: 70%;">
+                            <p>mosafer@gmail.com <br> saad@gmail.com</p>
+                          </div>
+
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-lg-12 ">
+                      <div class="cont1">
+                        <div class="d-flex align-items-center flex-nowarp">
+                          <div class=" im" style="width: 30%;">
+                            <img src="img/h.png" class="img-fluid" alt="صورة">
+                          </div>
+                          <div class=" cont1-text" style="width: 70%;">
+  <p class="phone2" id="mynum">967 158 772  967+    </p>
+         <p class="phone2" id="mynum1">339 035 780  967+    </p>                          </div>
+
+                        </div>
+                      </div>
+                    </div>
+
+
+                    <div class="col-lg-12 ">
+                      <div class="cont1 ">
+                        <div class="d-flex align-items-center flex-nowarp">
+                          <div class=" im" style="width: 30%;">
+                            <img src="img/l.png" class="img-fluid" alt="صورة">
+                          </div>
+                          <div class=" cont1-text" style="width: 70%;">
+
+                            <p id="loc"> اليمن - صنعاءالامانه - شارع الزبيري - امام سبافون</p>
+                          </div>
+
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+
+
+
+
+
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+
+
+        <div class="nm3 col-12 col-md-6 col-lg-4 mb-4 order-2">
+          <div class="contact p-3">
+            <div class="d-flex align-items-center flex-nowarp">
+              <div class=" cont-text">
+                <h3 id="fast"> روابط سريعة</h3>
+                <a class="as" href="الرئيسية.html" id="manen">الرئيسية</a>
+                <a href="رحلاتي.html" id="travv">الرحلات</a>
+                <a href="تواصل معنا.html" id="connecttt"> تواصل معنا</a>
+                <a href="الاسالة الشائعة.html" id="qus"> الاسالة الشائعة</a>
+                <a href="من نحن.html" id="how"> من نحن</a>
+
+                <a href="احجز الان.html" id="boknow"> احجز رحلتك الان</a>
+
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+
+
+      </div>
+    </div>
+    <div class="end ">
+      <p id="end"> © 2026 وكالة مسافر. جميع الحقوق محفوظة </p>
+
+      <a href="#"><i class="fa-brands fa-facebook"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+
+  </footer>
+  <script src="js/jquery-4.0.0.min.js"></script>
+  <script src="js/saad.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
